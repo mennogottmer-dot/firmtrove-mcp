@@ -1,0 +1,8 @@
+{
+  "name": "firmtrove",
+  "version": "0.2.0",
+  "description": "Search, count and export Dutch companies (KVK) from Claude Code.",
+  "author": { "name": "FirmTrove", "email": "hello@firmtrove.com" },
+  "homepage": "https://firmtrove.com/en/developers/",
+  "license": "MIT"
+}

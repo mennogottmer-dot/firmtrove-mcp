@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "firmtrove": { "type": "http", "url": "https://app.firmtrove.nl/mcp" }
+  }
+}

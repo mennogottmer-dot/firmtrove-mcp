@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.firmtrove/firmtrove",
+  "title": "FirmTrove",
+  "description": "Search, count and export Dutch companies from your AI agent. Sign in with OAuth.",
+  "version": "0.2.0",
+  "websiteUrl": "https://firmtrove.com/en/developers/",
+  "icons": [
+    { "src": "https://firmtrove.com/assets/brand/logo/firmtrove-app-icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://firmtrove.com/assets/brand/logo/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://app.firmtrove.nl/mcp" }
+  ]
+}

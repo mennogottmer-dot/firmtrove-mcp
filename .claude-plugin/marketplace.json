@@ -1,0 +1,17 @@
+{
+  "name": "firmtrove",
+  "owner": {
+    "name": "FirmTrove",
+    "email": "hello@firmtrove.com"
+  },
+  "metadata": {
+    "description": "FirmTrove: Dutch company data in Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "firmtrove",
+      "source": "./plugins/firmtrove",
+      "description": "Search, count and export Dutch companies (KVK) from Claude Code."
+    }
+  ]
+}

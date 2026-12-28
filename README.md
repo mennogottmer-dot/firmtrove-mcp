@@ -15,6 +15,8 @@ This repository holds the connection details only. The server is hosted by FirmT
 
 **Claude (claude.ai and desktop):** add FirmTrove from Claude's connector directory and sign in with your FirmTrove account.
 
+**ChatGPT:** open [FirmTrove in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b17dfce75bc81918f7e30fd2d848484), click Connect and sign in with your FirmTrove account.
+
 **Claude Code, as a plugin:**
 
 ```
